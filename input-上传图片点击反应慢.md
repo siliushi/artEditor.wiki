@@ -6,6 +6,6 @@
 ```
 <input type="file" accept="image/gif,image/jpeg,image/jpg,image/png">
 ```
-这样每次点击就会响应很快
-另外，
+这样每次点击就会响应很快    
+另外     
 在ios高版本capture="camera"会导致直接开启摄像头，不会弹出选择本地相册
